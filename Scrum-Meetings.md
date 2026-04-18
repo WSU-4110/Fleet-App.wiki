@@ -6,7 +6,7 @@ Scrum meetings were held twice a week, where each member discussed what they had
 
 ## Table of Contents
 
-| Date        | Sprint Phase |
+| Date       | Sprint Phase |
 |------------|-------------|
 | [01/27/2026](#meeting-01272026) | Pre-Sprint |
 | [01/29/2026](#meeting-01292026) | Pre-Sprint |
