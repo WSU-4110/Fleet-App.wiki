@@ -15,6 +15,21 @@ Fleet Tracker is an application designed to help businesses manage and monitor t
 * Ashley Li
 * Ben Li
 ## Tech Stack
+* Frontend: Swift/SwiftUI
+* Backend & Cloud Services: Gogle Firebase
+* Version Control: GitHub
+## Sprint Timeline
+| Sprint | Dates | Goals |
+| -------- | -------- | -------- |
+| Pre-Sprint | Week 1-2 | Project proposal, planning
+| Sprint 1 | Week 3-4 | Setup, architecture design, API specification, start UI
+| Sprint 2 | Weeks 5-7 | GPS integration, Google Maps API, frontend core UI, mileage engine, receipt system, S3 integration
+| Sprint 3 | Weeks 8-10 | Internal & External testing, optimization, documentation, final touches
+
+
+
+
+
 
 
 
