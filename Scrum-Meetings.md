@@ -174,6 +174,7 @@ Sprint 1 Pushed Issues
 
 #### Goals <a name="meeting-02192026-goals"></a>
 * Finalize and submit UML
+* Start plan for sprint 2
 
 
 ---
@@ -182,10 +183,19 @@ Sprint 1 Pushed Issues
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-02242026-review"></a>
-* 
+* Plan sprint 2
+* Divide work
 
 #### Goals <a name="meeting-02242026-goals"></a>
-* 
+* Start working on sprint 2
+
+| Member       | Sprint 2 Task |
+|------------|-------------|
+| Maher Yousif | Custom widgets, Photo upload function, Finalize log-out function|
+| Ashley Li | Access code function, Drop-down menu, UI for admin and employee view, finalized clock-in clock-out feature |
+| Shukurillo Ergashov | Add and delete employees function, Move shift section to navigation, Filtering option |
+| Mohammad Muksith | Real-time location updates in Firebase, Change Apple Maps to Google Maps in Firebase |
+| Ben Li | Register page, Map page, Expenses page, Dashboard page |
 
 ---
 
@@ -193,10 +203,13 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-02262026-review"></a>
-* 
+* Debugging code
+* Performing unit tests
+* Design pattern implementations
 
 #### Goals <a name="meeting-02262026-goals"></a>
-* 
+* Pass all unit tests
+* Continue working on sprint 2 tasks
 
 ---
 
