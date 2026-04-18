@@ -121,10 +121,19 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-02102026-review"></a>
-* 
+* Plan sprint 1
+* Divide work
 
 #### Goals <a name="meeting-02102026-goals"></a>
-* 
+* Start working on sprint 1
+
+| Member       | Sprint 1 Task |
+|------------|-------------|
+| Maher Yousif | Sign-up page, Log-out function, Google Map integration, General UI |
+| Ashley Li | Registration page, UML, General UI |
+| Shukurillo Ergashov | Create classes, Initial folder structure, General UI |
+| Mohammad Muksith | Configure Firebase, User Location on app, Authentication configuration on Firebase |
+| Ben Li | Log-in page, General UI, React router system for web, Forgot password page |
 
 ---
 
