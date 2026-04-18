@@ -34,12 +34,18 @@ Scrum meetings were held twice a week, where each member discussed what they had
 ### 01/27/2026 - Pre-Sprint <a name="meeting-01272026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
-Review
+#### Review <a name="meeting-01272026-review"></a>
 * Discussed core app/webpage requirements and overall goals
 * General planning and outlining key goals
 * Assigned team roles and clarified individual responsibilities
 * Determined how to divide tasks and distribute workload across members
 * Reviewed communication methods and expectations for collaboration
+
+#### Goals <a name="meeting-01272026-discussion"></a>
+* Begin GitHub setup
+* Have solid ideas of tasks for each team member
+
+---
 
 ### 01/29/2026 - Pre-Sprint <a name="meeting-01292026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
