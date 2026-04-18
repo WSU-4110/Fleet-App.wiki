@@ -44,62 +44,249 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 #### Goals <a name="meeting-01272026-discussion"></a>
 * Begin GitHub setup
 * Have solid ideas of tasks for each team member
+* Project presentation 01
 
 ---
 
 ### 01/29/2026 - Pre-Sprint <a name="meeting-01292026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-01292026-review"></a>
+* Review stakeholders
+* Discuss tech stack and finalize decision
+  * Frontend: Swift/SwiftUI, React.js
+  * Backend & Cloud Services: Google Firebase
+  * Version Control: GitHub
+
+#### Goals <a name="meeting-01292026-goals"></a>
+* Assignment 2 - SRS
+* Review stakeholders
+* Compile list of non-functional requirements
+* Compile list of functional requirements
+
+---
+
 ### 02/03/2026 - Pre-Sprint <a name="meeting-02032026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-02032026-review"></a>
+* Compile list of non-functional requirements
+* Compile list of functional requirements
+* Finalized list of NFR and FR:
+  * FR01: Customer Greetings UI
+  * FR02: Login
+  * FR03: Logout
+  * FR04: Registration
+  * FR05: Easy Location Tracking
+  * FR06: Mileage Tracking
+  * FR07: Expense Tracking
+  * FR08: Live Vehicle Tracking
+  * FR09: 3-Click Canceling
+  * FR10: Insightful Expense Breakdown
+  * FR11: Clock-in
+  * FR12: Clock-out
+  * FR13: Break
+  * FR14: Help Section
+  * FR15: Data Collection
+  * FR16: Employees Listing
+  * FR18: Google Maps Integration
+  * NFR01: Simple UI
+  * NFR02: Visually Appealing Interface
+  * NFR03: Intuitive Payment Processing
+  * NFR04: Fast Performance
+  * NFR05: Simple Login/Signup for Employees
+  * NFR06: Structured Codebase
+
+#### Goals <a name="meeting-02032026-goals"></a>
+* Submit Assignment 2 - SRS
+* Create issues on GitHub
+
+---
 
 ### 02/05/2026 - Pre-Sprint <a name="meeting-02052026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-02052026-review"></a>
+* Brainstormed more features
+* Discussed the overall visual design of the app and webpage
+* Discussed time frames for each milestone
+
+#### Goals <a name="meeting-02052026-goals"></a>
+* Add more issues for new NFR features
+* Ensure team members have an understanding of responsibilities in preparation for sprint 1
+
+---
+
 ### 02/10/2026 - Sprint 1 <a name="meeting-02102026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-02102026-review"></a>
+* 
+
+#### Goals <a name="meeting-02102026-goals"></a>
+* 
+
+---
 
 ### 02/12/2026 - Sprint 1 <a name="meeting-02122026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-02122026-review"></a>
+* 
+
+#### Goals <a name="meeting-02122026-goals"></a>
+* 
+
+---
+
 ### 02/17/2026 - Sprint 1 <a name="meeting-02172026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-02172026-review"></a>
+* 
+
+#### Goals <a name="meeting-02172026-goals"></a>
+* 
+
+---
 
 ### 02/19/2026 - Sprint 1 <a name="meeting-02192026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-02192026-review"></a>
+* 
+
+#### Goals <a name="meeting-02192026-goals"></a>
+* 
+
+---
+
 ### 02/24/2026 - Sprint 2 <a name="meeting-02242026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-02242026-review"></a>
+* 
+
+#### Goals <a name="meeting-02242026-goals"></a>
+* 
+
+---
 
 ### 02/26/2026 - Sprint 2 <a name="meeting-02262026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-02262026-review"></a>
+* 
+
+#### Goals <a name="meeting-02262026-goals"></a>
+* 
+
+---
+
 ### 03/03/2026 - Sprint 2 <a name="meeting-03032026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-03032026-review"></a>
+* 
+
+#### Goals <a name="meeting-03032026-goals"></a>
+* 
+
+---
 
 ### 03/05/2026 - Sprint 2 <a name="meeting-03052026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-03052026-review"></a>
+* 
+
+#### Goals <a name="meeting-03052026-goals"></a>
+* 
+
+---
+
 ### 03/10/2026 - Sprint 2 <a name="meeting-03102026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-03102026-review"></a>
+* 
+
+#### Goals <a name="meeting-03102026-goals"></a>
+* 
+
+---
 
 ### 03/12/2026 - Sprint 2 <a name="meeting-03122026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-03122026-review"></a>
+* 
+
+#### Goals <a name="meeting-03122026-goals"></a>
+* 
+
+---
+
 ### 03/24/2026 - Sprint 3 <a name="meeting-03242026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-03242026-review"></a>
+* 
+
+#### Goals <a name="meeting-03242026-goals"></a>
+* 
+
+---
 
 ### 03/26/2026 - Sprint 3 <a name="meeting-03262026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-03262026-review"></a>
+* 
+
+#### Goals <a name="meeting-03262026-goals"></a>
+* 
+
+---
+
 ### 03/31/2026 - Sprint 3 <a name="meeting-03312026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-03312026-review"></a>
+* 
+
+#### Goals <a name="meeting-03312026-goals"></a>
+* 
+
+---
 
 ### 04/02/2026 - Sprint 3 <a name="meeting-04022026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-04022026-review"></a>
+* 
+
+#### Goals <a name="meeting-04022026-goals"></a>
+* 
+
+---
+
 ### 04/07/2026 - Sprint 3 <a name="meeting-04072026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
+#### Review <a name="meeting-04072026-review"></a>
+* 
+
+#### Goals <a name="meeting-04072026-goals"></a>
+* 
+
+---
+
 ### 04/09/2026 - Sprint 3 <a name="meeting-04092026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
+
+#### Review <a name="meeting-04092026-review"></a>
+* 
+
+#### Goals <a name="meeting-04092026-goals"></a>
+* 
