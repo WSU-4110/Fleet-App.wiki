@@ -166,11 +166,11 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 
 #### Review <a name="meeting-02192026-review"></a>
 Sprint 1 Pushed Issues
-* Maher Yousif: Log-in, Log-out, Google Maps [e741856](https://github.com/WSU-4110/Fleet-App/tree/sprint_1/issue_8_and_10/Maher_Yousif)
-* Ashley Li: Registration page [f88ff1d](https://github.com/WSU-4110/Fleet-App/tree/sprint_1/issue_11_Ashley_Li)
+* Maher Yousif: Log-in, Log-out, Google Maps [e741856](https://github.com/WSU-4110/Fleet-App/commit/e741856ec132bb4b65674c93cefd18af713bdde8)
+* Ashley Li: Registration page [f88ff1d](https://github.com/WSU-4110/Fleet-App/commit/f88ff1dd846e878c590c654bccdeaa8086cf8ed3)
 * Shukurillo Ergashov: Create Classes, Folder Structure [736d125](https://github.com/WSU-4110/Fleet-App/commit/736d1251c1eb909180973824aa1dff7a9172f00e), [aed1df4](https://github.com/WSU-4110/Fleet-App/commit/aed1df4306f73777e2beef8677101178737fe00d)
-* Mohammad Muksith: Clock out [a83d366](https://github.com/WSU-4110/Fleet-App/tree/sprint_1/issue_5_Mohammad_Muksith)
-* Ben Li: Log-in (web) [7cc6f59](https://github.com/WSU-4110/Fleet-App/tree/sprint_1/issue24/Benjamin_Li)
+* Mohammad Muksith: Clock out [a83d366](https://github.com/WSU-4110/Fleet-App/commit/a83d366fd439437f87d5924d1dcf0689aaabf75e)
+* Ben Li: Log-in (web) [7cc6f59](https://github.com/WSU-4110/Fleet-App/commit/7cc6f59a6a2689b3752b79a9badc161d293691d6)
 
 #### Goals <a name="meeting-02192026-goals"></a>
 * Finalize and submit UML
