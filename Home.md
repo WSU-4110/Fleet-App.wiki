@@ -9,11 +9,11 @@ Fleet Tracker is an application designed to help businesses manage and monitor t
 * Smart Reports
 * Tax Support
 ## Contributers
-* Maher Yousif
-* Shukurillo Ergashov
-* Mohammad Muksith
-* Ashley Li
-* Ben Li
+* Maher Yousif [Maher2732](https://github.com/Maher2732)
+* Shukurillo Ergashov [shukurrio](https://github.com/shukurrio)
+* Mohammad Muksith [MohammadMuksith](https://github.com/MohammadMuksith)
+* Ashley Li [ashleywli](https://github.com/ashleywli)
+* Ben Li [hh4144](https://github.com/hh4144)
 ## Tech Stack
 * Frontend: Swift/SwiftUI, React.js
 * Backend & Cloud Services: Google Firebase
