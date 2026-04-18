@@ -191,7 +191,7 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 
 | Member       | Sprint 2 Task |
 |------------|-------------|
-| Maher Yousif | Custom widgets, Photo upload function, Finalize log-out function|
+| Maher Yousif | Custom widgets, Photo upload function, Finalize log-in function|
 | Ashley Li | Access code function, Drop-down menu, UI for admin and employee view, finalized clock-in clock-out feature |
 | Shukurillo Ergashov | Add and delete employees function, Move shift section to navigation, Filtering option |
 | Mohammad Muksith | Real-time location updates in Firebase, Change Apple Maps to Google Maps in Firebase |
@@ -203,12 +203,9 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-02262026-review"></a>
-* Debugging code
-* Performing unit tests
-* Design pattern implementations
+* Update team members on sprint 2 task status
 
 #### Goals <a name="meeting-02262026-goals"></a>
-* Pass all unit tests
 * Continue working on sprint 2 tasks
 
 ---
@@ -217,10 +214,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03032026-review"></a>
-* 
+* Update team members on sprint 2 task status
 
 #### Goals <a name="meeting-03032026-goals"></a>
-* 
+* Continue working on sprint 2 tasks
 
 ---
 
@@ -228,10 +225,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03052026-review"></a>
-* 
+* Update team members on sprint 2 task status
 
 #### Goals <a name="meeting-03052026-goals"></a>
-* 
+* Continue working on sprint 2 tasks
 
 ---
 
@@ -239,10 +236,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03102026-review"></a>
-* 
+* Update team members on sprint 2 task status
 
 #### Goals <a name="meeting-03102026-goals"></a>
-* 
+* Continue working on sprint 2 tasks
 
 ---
 
@@ -250,10 +247,15 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03122026-review"></a>
-* 
+Sprint 2 Pushed Issues
+* Maher Yousif: Widgets, Persistent Log-in [33ba42b](https://github.com/WSU-4110/Fleet-App/commit/33ba42b492d874722a3db1e836f207254b607bf5)
+* Ashley Li: Access Code, Drop Menu, Persistent Clock-in/Clock-out [250fdc7](https://github.com/WSU-4110/Fleet-App/commit/250fdc79d1a898acf30a372b0d2734fb16c7c448)
+* Shukurillo Ergashov: Add/Delete, Shift/Navigation, Filtering [daa6236](https://github.com/WSU-4110/Fleet-App/commit/daa62365878623b0ba787847976fa857df025080), [ff4dfd0](https://github.com/WSU-4110/Fleet-App/commit/ff4dfd088709374e4f31ffb734ed808452cd24d0), [f46ef39](https://github.com/WSU-4110/Fleet-App/commit/f46ef398c0da2867cda948676b52b7ab3d6cd554), [9b33305](https://github.com/WSU-4110/Fleet-App/commit/9b3330535c1dfbceae1754ba29336d9a6910d325)
+* Mohammad Muksith: Location Tracking Updates [fee02cc](https://github.com/WSU-4110/Fleet-App/commit/fee02cca5ec5ac25f39dfd5ba5b061c9b9f3b60a)
+* Ben Li: Register page, Dashboard, Expenses page, Map page[0321fae](https://github.com/WSU-4110/Fleet-App/commit/0321faed667c0c67a70456d01c2703f085cc8170)
 
 #### Goals <a name="meeting-03122026-goals"></a>
-* 
+* Start plan for sprint 3
 
 ---
 
