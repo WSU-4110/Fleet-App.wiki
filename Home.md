@@ -15,7 +15,7 @@ Fleet Tracker is an application designed to help businesses manage and monitor t
 * Ashley Li
 * Ben Li
 ## Tech Stack
-* Frontend: Swift/SwiftUI
+* Frontend: Swift/SwiftUI, React.js
 * Backend & Cloud Services: Google Firebase
 * Version Control: GitHub
 ## Sprint Timeline
