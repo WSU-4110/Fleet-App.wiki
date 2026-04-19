@@ -14,20 +14,20 @@ Tasks:
 * Add basic instructions
 
 ### NFR02 - Visually Appealing Interface
-> The application should have an attractive and modern design to improve user experience
+> Users should be able to enjoy the visual appeal of the app/webpage, providing a more professional, enjoyable experience
 Tasks:
 * Use consistent color schemes
 * Design visually clean and modern UI components
 * Ensure no grammar/spelling mistakes
 
 ### NFR03 - Intuitive Payment Processing
-> Payment-related features should be easy to understand and use without confusion
+> Users should be able to use payment features without confusion
 Tasks:
 * Design simple and clear payment UI
 * Ensure minimal steps for completing actions
 
 ### NFR04 - Fast Performance
-> The application should respond quickly to user actions and load efficiently
+> Users should be able to experience quick load times
 Tasks:
 * Optimize data fetching from Firebase
 * Reduce load times for screens and components
