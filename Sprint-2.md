@@ -15,18 +15,17 @@ Tasks:
 * Allow users to view mileage history
 
 ### FR07 - Expense Tracking
-> Users should be able to track vehicle-related expenses such as fuel and maintenance
+> Users should be able to track expenses such as fuel and maintenance
 Tasks:
-* Build expense input form
+* Build receipt intake (photo upload)
 * Store expense data in Firebase
-* Display a list of recorded expenses
+* Display a list of recorded expenses as well as photos uploaded
 
 ### FR08 - Live Vehicle Tracking
-> Users should be able to view real-time vehicle locations
+> Users should be able to view live vehicle locations
 Tasks:
 * Connect location data to frontend
-* Display live updates of vehicle position
-* Ensure smooth real-time updates
+* Display live updates
 
 ### FR09 - 3-Click Canceling
 > Users should be able to cancel actions within three clicks for better usability
@@ -66,7 +65,7 @@ Tasks:
 ### FR15 - Data Collection (Receipts, etc.)
 > Users should be able to upload and store receipts and related data
 Tasks:
-* Create receipt upload feature
+* Create a receipt upload feature
 * Store images in Firebase Storage
 * Link receipts to user or vehicle records
 
