@@ -37,38 +37,28 @@ Tasks:
 * Display location data on screen
 * Connect frontend with backend location data (Firebase)
 
-### FR06 - Mileage Tracking
-> Users should be able to track vehicle mileage to monitor usage and expenses
+### NFR01 - Simple UI
+> The application should have a clean and easy-to-use interface to ensure a smooth user experience
 Tasks:
-* Create mileage input/display UI
-* Store mileage data in Firebase
-* Display historical mileage data
+* Design a minimal and intuitive UI layout
+* Ensure consistency across all screens (colors, fonts, buttons)
+* Reduce clutter and unnecessary elements
+* Make navigation straightforward and user-friendly
 
-### FR07 - Expense Tracking
-> Users should be able to track expenses related to vehicles such as fuel and maintenance
+### NFR05 - Simple Login/SignUp for Employees
+> Employees should be able to easily log in or sign up without confusion or unnecessary steps
 Tasks:
-* Build expense input UI
-* Store expense data in Firebase
-* Display expense records
+* Design simple login and signup forms
+* Minimize required input fields
+* Ensure clear error messages and validation
+* Integrate Firebase Authentication for user management
 
-### FR08 - Live Vehicle Tracking
-> Users should be able to view real-time vehicle movement
+### FR18 - Google Maps Integration
+> Users should be able to view vehicle locations on an interactive map for better tracking and management
 Tasks:
-* Integrate Google Maps API
-* Display live vehicle location on map
-* Update vehicle position dynamically
+* Integrate Google Maps API into the application
+* Display vehicle locations using map markers
+* Allow basic map interactions
+* Connect real-time or stored location data to the map
 
-### FR09 - 3-Click Canceling
-> Users should be able to cancel an action within three clicks for usability and efficiency
-Tasks:
-* Design simple cancel workflow
-* Implement cancel button functionality
-* Ensure cancellation is responsive and intuitive
-
-### FR10 - Insightful Expense Breakdown
-> Users should be able to view detailed breakdowns of expenses for better decision-making
-Tasks:
-* Create expense summary UI
-* Categorize expenses (fuel, maintenance, etc.)
-* Display visual breakdown (charts or lists)
 
