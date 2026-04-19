@@ -3,7 +3,7 @@ The bulk of the project functions. Implementing basic functions needed for the a
 
 ## Details
 * Sprint 2 dates: 02/24/2026 - 03/12/2026
-* Sprint 1 meeting locations: In-person
+* Sprint 2 meeting locations: In-person
 * Participants: Maher Yousif, Shukurillo Ergashov, Mohammad Muksith, Ashley Li, Ben Li
 
 ## Sprint 2 User Stories and Tasks
