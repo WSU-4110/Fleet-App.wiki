@@ -272,11 +272,11 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 
 | Member       | Sprint 3 Task |
 |------------|-------------|
-| Maher Yousif ||
-| Ashley Li ||
-| Shukurillo Ergashov ||
-| Mohammad Muksith ||
-| Ben Li ||
+| Maher Yousif |General Updates|
+| Ashley Li |General Updates|
+| Shukurillo Ergashov |General Updates|
+| Mohammad Muksith |General Updates|
+| Ben Li |General Updates|
 
 ---
 
@@ -284,10 +284,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03262026-review"></a>
-* 
+* Update team members on Sprint 3 status
 
 #### Goals <a name="meeting-03262026-goals"></a>
-* 
+* Continue working on Sprint 3 tasks
 
 ---
 
@@ -295,10 +295,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-03312026-review"></a>
-* 
+* Update team members on Sprint 3 status
 
 #### Goals <a name="meeting-03312026-goals"></a>
-* 
+* Continue working on Sprint 3 tasks
 
 ---
 
@@ -306,10 +306,10 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-04022026-review"></a>
-* 
+* Update team members on Sprint 3 status
 
 #### Goals <a name="meeting-04022026-goals"></a>
-* 
+* Continue working on Sprint 3 tasks
 
 ---
 
@@ -317,18 +317,20 @@ Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Be
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
 #### Review <a name="meeting-04072026-review"></a>
-* 
+* Update team members on Sprint 3 status
 
 #### Goals <a name="meeting-04072026-goals"></a>
-* 
+* Continue working on Sprint 3 tasks
 
 ---
 
 ### 04/09/2026 - Sprint 3 <a name="meeting-04092026"></a>
 Participants: Maher Yousif, Ashley Li, Shukurillo Ergashov, Mohammad Muksith, Ben Li
 
-#### Review <a name="meeting-04092026-review"></a>
-* 
+Sprint 3 Pushed Issues
+* Maher Yousif: General Updates [3617e58](https://github.com/WSU-4110/Fleet-App/commit/3617e58310c748059c8fbc71e6b11da3dbdbd63b)
+* Ashley Li: General Updates [529f5cb](https://github.com/WSU-4110/Fleet-App/commit/529f5cb1f93ee7877779669545fbd6bd120ff169)
+* Shukurillo General Updates [9ee13bf](https://github.com/WSU-4110/Fleet-App/commit/9ee13bfca3c386a36e4ded138e7a91438c384e66)
+* Mohammad Muksith: General Updates [9c59837](https://github.com/WSU-4110/Fleet-App/commit/9c598379e143aedb3dd34a37da804f9a94480746)
+* Ben Li: General Updates [659102f](https://github.com/WSU-4110/Fleet-App/commit/659102f84513ef4c784e5ecef0c0689ba0b80b4f)
 
-#### Goals <a name="meeting-04092026-goals"></a>
-* 
